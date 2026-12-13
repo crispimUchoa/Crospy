@@ -1,0 +1,47 @@
+# Build directories (Qt Creator default shadow builds & CMake)
+build/
+build-*/
+*-[Bb]uild-*/
+CMakeLists.txt.user*
+CMakeCache.txt
+CMakeFiles/
+cmake_install.cmake
+Makefile
+*.ninja
+.ninja_log
+.ninja_deps
+
+# Qt generated files & logs
+*.autosave
+*.qmake.stash
+*.pro.user*
+*.pri.user*
+moc_*.cpp
+qrc_*.cpp
+ui_*.h
+*.qm
+
+# Compiled binaries and libraries
+*.o
+*.obj
+*.a
+*.lib
+*.so
+*.so.*
+*.dylib
+*.dll
+*.exe
+*.app/
+*.out
+
+# IDE / Editor metadata
+.qtc/
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+
+# OS files
+.DS_Store
+Thumbs.db
